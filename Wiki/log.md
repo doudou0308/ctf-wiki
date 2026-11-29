@@ -2,7 +2,7 @@
 title: Activity Log
 tags: [meta, log]
 created: 2026-06-07
-updated: 2026-06-08
+updated: 2026-11-29
 ---
 
 # Activity Log
@@ -420,3 +420,8 @@ Synthesized 1124 GHSA entries into 8 curated concept pages organized by vulnerab
 | Forensics | [[forensics/source-index--des-ctf-forensics]] | 37 |
 
 **更新：** [[ctf/source-corpus--des-ctf-knowledge]]（修正为 1027 篇 / 723 场 + 索引页导航）、index.md（+14 页，ingested: 261，新增 Source Indexes 分区）、log.md。
+
+## [2026-11-29 21:38] create | AES 行移位手算
+
+- 新增 [[crypto/aes-shiftrows-worked-example]]，记录按列填入、行移位和逆向验算。
+- 在 [[index]] 的 Crypto 小节添加入口。
