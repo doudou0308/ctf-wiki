@@ -2,7 +2,7 @@
 title: Wiki Index
 tags: [meta, index]
 created: 2026-06-07
-updated: 2026-11-01
+updated: 2026-11-29
 ingested: 261
 ---
 
@@ -72,6 +72,7 @@ This is the catalog of all pages in the wiki. Each entry includes a link, a one-
 | [[crypto/rsa-low-exponent-attack]] | RSA e=3 低指数攻击，直接开立方还原明文 |
 | [[crypto/ecdsa-nonce-reuse]] | ECDSA nonce 重用导致私钥恢复 |
 | [[crypto/xor-known-plaintext-docx]] | XOR 已知明文攻击恢复 DOCX，需 ROT13 二次解码 |
+| [[crypto/aes-shiftrows-worked-example]] | AES 状态矩阵、行移位与逆行移位手算 |
 | [[crypto/cpa-side-channel-aes]] | CPA 功耗分析恢复 AES-128 密钥 |
 | [[crypto/ghsa-crypto-weakness]] | GHSA 加密/随机数漏洞合集（~15 篇） |
 | [[crypto/hastad-coppersmith-linear-padding]] | Hastad Broadcast + Coppersmith 线性填充 RSA |
