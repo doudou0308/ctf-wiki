@@ -99,7 +99,7 @@ git clone https://github.com/doudou0308/ctf-wiki.git
 ```
 1. 源文档放入 raw/
 2. Agent 按 AGENTS.md 规则 → 摄入到 Wiki/ 对应赛道
-3. 更新 index.md + log.md
+3. 更新 Wiki/index.md 和 Wiki/log.md
 ```
 
 ---
