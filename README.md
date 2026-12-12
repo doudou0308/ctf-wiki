@@ -33,6 +33,11 @@ CTF knowledge base for LLM agents — organized as a three-layer wiki</p>
 - **Multi-source synthesis** — 整理来自 CTF WP、GHSA、CVE 和学术文章的资料；具体内容需结合原始来源核实
 - **Continuous ingest** — 根据可用资料持续整理与更新
 
+## Recent updates
+
+- AES 笔记补充 ShiftRows 的逐步示例，展示每一行如何循环移位。 [PR #2](https://github.com/doudou0308/ctf-wiki/pull/2)
+- 统一仓库说明中的 `Wiki/` 路径大小写，便于在 Linux 等区分大小写的环境中查阅。 [PR #1](https://github.com/doudou0308/ctf-wiki/pull/1)
+
 ## 📊 Stats
 
 以下为 README 记录的统计快照，随仓库更新可能变化。
